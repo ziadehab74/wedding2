@@ -164,7 +164,7 @@ function Nav() {
 
 /* ── HERO (original boho style) ── */
 function Hero() {
-  const cd = useCountdown("2026-06-12T19:00:00");
+  const cd = useCountdown("2026-04-02T19:00:00");
   const anim = (delay) => ({
     animation: `fadeUp 1s ${delay}s ease both`,
   });
@@ -201,21 +201,21 @@ function Hero() {
       </p>
 
       <h1 style={{ ...anim(0.2), position:"relative", zIndex:2, fontFamily:"'Cormorant Garamond', serif", fontSize:"clamp(3rem, 8vw, 5.5rem)", fontWeight:300, lineHeight:1, color:"#fff" }}>
-        Ziad
+        Ahmed
         <span style={{ display:"block", fontFamily:"'Cormorant Garamond', serif", fontSize:"clamp(1.8rem,4vw,3.2rem)", color:colors.gold, fontStyle:"italic", lineHeight:1.2 }}>
           &amp;
         </span>
-        Diana
+        Nada
       </h1>
 
       {/* Gold divider */}
       <div style={{ ...anim(0.4), position:"relative", zIndex:2, width:"120px", height:"1px", background:`linear-gradient(to right, transparent, ${colors.gold}, transparent)`, margin:"2rem auto" }}/>
 
       <p style={{ ...anim(0.5), position:"relative", zIndex:2, fontFamily:"'Cormorant Garamond', serif", fontSize:"1rem", fontStyle:"italic", color:"rgba(255,255,255,0.9)", letterSpacing:"0.05em" }}>
-        Friday, the Twelfth of June, Two Thousand &amp; Twenty-Six
+        Thursday, the two of April, Two Thousand &amp; Twenty-Six
       </p>
       <p style={{ ...anim(0.6), position:"relative", zIndex:2, fontSize:"0.75rem", letterSpacing:"0.2em", textTransform:"uppercase", color:"rgba(255,255,255,0.7)", marginTop:"0.5rem" }}>
-        Lumira Hall · Dar Al-Ishara · Al-Thawra Street
+        Concord Wedding Hall · inside cairo airport
       </p>
 
       {/* Countdown */}
@@ -254,9 +254,9 @@ function SectionHeader({ tag, title, titleEm }) {
 /* ── EVENT DETAILS ── */
 function Details() {
   const cards = [
-    { icon:"🗓", title:"The Date", body:"Friday\nJune 12, 2026" },
+    { icon:"🗓", title:"The Date", body:"Thursday\nApril 2, 2026" },
     { icon:"🕖", title:"The Time", body:"Ceremony begins at\n7:00 PM" },
-    { icon:"🌿", title:"The Venue", body:"Lumira Hall\nDar Al-Ishara\nAl-Thawra Street" },
+    { icon:"🌿", title:"The Venue", body:"Concord Wedding Hall\ninside cairo airport" },
     { icon:"👗", title:"Dress Code", body:"Formal Attire\nSoft & Earthy Tones\nWelcome" },
   ];
   return (
@@ -346,18 +346,18 @@ function Location() {
 
         <div className="reveal" style={{ borderRadius:"2px", overflow:"hidden", border:"1px solid rgba(201,169,110,0.25)", boxShadow:"0 20px 60px rgba(0,0,0,0.45)", position:"relative" }}>
           <iframe
-            src="https://www.openstreetmap.org/export/embed.html?bbox=31.3463%2C30.0791%2C31.3523%2C30.0831&layer=mapnik&marker=30.081106593046083%2C31.349298909974753"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=31.385%2C30.115%2C31.391%2C30.119&layer=mapnik&marker=30.117127649593613%2C31.38817012665805"
             style={{ width:"100%", height:"420px", display:"block", border:"none" }}
-            allowFullScreen loading="lazy" title="Lumira Hall Location"
+            allowFullScreen loading="lazy" title="Concord Wedding Hall Location"
           />
           <div style={{ position:"absolute", bottom:"1.5rem", left:"1.5rem", background:"rgba(26,15,10,0.9)", backdropFilter:"blur(8px)", border:"1px solid rgba(201,169,110,0.28)", padding:"1rem 1.4rem", maxWidth:"230px" }}>
-            <div style={{ fontFamily:"'Cormorant Garamond',serif", fontSize:"1.05rem", color:colors.gold, marginBottom:"0.3rem" }}>Lumira Hall</div>
-            <div style={{ fontSize:"0.7rem", color:"rgba(255,255,255,0.5)", lineHeight:1.6, fontFamily:"'Jost',sans-serif" }}>Dar Al-Ishara<br/>Al-Thawra Street, Cairo</div>
+            <div style={{ fontFamily:"'Cormorant Garamond',serif", fontSize:"1.05rem", color:colors.gold, marginBottom:"0.3rem" }}>Concord Wedding Hall</div>
+            <div style={{ fontSize:"0.7rem", color:"rgba(255,255,255,0.5)", lineHeight:1.6, fontFamily:"'Jost',sans-serif" }}>inside cairo airport<br/>Cairo</div>
           </div>
         </div>
 
         <div className="reveal" style={{ textAlign:"center", marginTop:"2rem" }}>
-          <a className="map-dir-btn" href="https://www.google.com/maps/dir/?api=1&destination=30.081106593046083,31.349298909974753" target="_blank" rel="noopener noreferrer">
+          <a className="map-dir-btn" href="https://www.google.com/maps/dir/?api=1&destination=30.117127649593613,31.38817012665805" target="_blank" rel="noopener noreferrer">
             ↗ &nbsp; Get Directions
           </a>
         </div>
@@ -391,7 +391,7 @@ function RSVP() {
       };
 
       const response = await emailjs.send("service_wdjka3c", "template_8k50qpf", {
-        to_email: "zehab028@gmail.com",
+        to_email: "Ahmedsalim1516010@gmail.com",
         guest_name: guestData.name,
         attendees: guestData.attendees,
         message: guestData.message,
@@ -613,7 +613,7 @@ function Footer() {
         zIndex: 0,
       }} />
       <div style={{ position:"relative", zIndex:1 }}>
-      <p>June 12, 2026 &nbsp;·&nbsp; Lumira Hall &nbsp;·&nbsp; Al-Thawra Street</p>
+      <p>April 2, 2026 &nbsp;·&nbsp; Concord Wedding Hall &nbsp;·&nbsp; inside cairo airport</p>
       <p style={{ marginTop:"1rem" }}>Made with <span style={{ color:colors.gold }}>♥</span></p>
       </div>
     </footer>
